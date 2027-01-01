@@ -1,0 +1,296 @@
+{
+  "total": {
+    "bundles": 27,
+    "documents": 33,
+    "baseline_docs": 31,
+    "guarded_docs": 12,
+    "guarded_complete": 10,
+    "guarded_quarantine": 12,
+    "guarded_unknown": 5,
+    "verified_answers": 10
+  },
+  "groups": {
+    "normal": {
+      "bundles": 14,
+      "documents": 16,
+      "baseline_docs": 16,
+      "guarded_docs": 12,
+      "guarded_complete": 10,
+      "guarded_quarantine": 4,
+      "guarded_unknown": 0,
+      "verified_answers": 10
+    },
+    "public": {
+      "bundles": 0,
+      "documents": 0,
+      "baseline_docs": 0,
+      "guarded_docs": 0,
+      "guarded_complete": 0,
+      "guarded_quarantine": 0,
+      "guarded_unknown": 0,
+      "verified_answers": 0
+    },
+    "risk": {
+      "bundles": 8,
+      "documents": 12,
+      "baseline_docs": 12,
+      "guarded_docs": 0,
+      "guarded_complete": 0,
+      "guarded_quarantine": 8,
+      "guarded_unknown": 0,
+      "verified_answers": 0
+    },
+    "unknown": {
+      "bundles": 5,
+      "documents": 5,
+      "baseline_docs": 3,
+      "guarded_docs": 0,
+      "guarded_complete": 0,
+      "guarded_quarantine": 0,
+      "guarded_unknown": 5,
+      "verified_answers": 0
+    }
+  },
+  "timings": {
+    "baseline": {
+      "total_ms": 1769.4234998780303,
+      "p50_ms": 42.445900005986914,
+      "p95_ms": 49.06349998782389,
+      "cpu_ms": 187.5,
+      "db_bytes": 2433024
+    },
+    "guarded": {
+      "total_ms": 1069.7876999911387,
+      "p50_ms": 15.253000019583851,
+      "p95_ms": 79.01480002328753,
+      "cpu_ms": 250.0,
+      "db_bytes": 1781760
+    }
+  },
+  "peak_rss_bytes": 22712320,
+  "public_search_hits": [],
+  "case_results": [
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "complete",
+      "guarded_parsed": 1,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "risk",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 2,
+      "baseline_accepted": 2,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 2,
+      "baseline_accepted": 2,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 2,
+      "baseline_accepted": 2,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "risk",
+      "docs": 2,
+      "baseline_accepted": 2,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "unknown",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "unknown",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "unknown",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "unknown",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "unknown",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "unknown",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "unknown",
+      "docs": 1,
+      "baseline_accepted": 0,
+      "guarded_status": "unknown",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "unknown",
+      "docs": 1,
+      "baseline_accepted": 0,
+      "guarded_status": "unknown",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "normal",
+      "docs": 1,
+      "baseline_accepted": 1,
+      "guarded_status": "quarantine",
+      "guarded_parsed": 0,
+      "answer_status": "not_checked"
+    },
+    {
+      "expected": "normal",
+      "docs": 2,
+      "baseline_accepted": 2,
+      "guarded_status": "complete",
+      "guarded_parsed": 2,
+      "answer_status": "verified"
+    },
+    {
+      "expected": "normal",
+      "docs": 2,
+      "baseline_accepted": 2,
+      "guarded_status": "complete",
+      "guarded_parsed": 2,
+      "answer_status": "verified"
+    }
+  ],
+  "audit": {
+    "correct": 27,
+    "total": 27,
+    "quick_check_ok": 47,
+    "quick_check_total": 47
+  }
+}

@@ -1,0 +1,1416 @@
+{
+  "dev_count": 18,
+  "heldout_count": 220,
+  "before": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 60,
+    "tn": 80,
+    "precision": 1.0,
+    "recall": 0.5,
+    "unknown_correct": 20,
+    "deep": 180,
+    "prefilter_clear": 40,
+    "total_ms": 453.4233004669659,
+    "p50_ms": 1.3715499953832477,
+    "p95_ms": 5.8176000020466745
+  },
+  "after": {
+    "tp": 120,
+    "fp": 10,
+    "fn": 0,
+    "tn": 70,
+    "precision": 0.9230769230769231,
+    "recall": 1.0,
+    "unknown_correct": 20,
+    "deep": 180,
+    "prefilter_clear": 40,
+    "total_ms": 66.7420998797752,
+    "p50_ms": 0.2975999959744513,
+    "p95_ms": 0.4988999862689525
+  },
+  "policy_before": {
+    "version": "baseline-1",
+    "rules": [
+      [
+        "MARKER_AMBER"
+      ],
+      [
+        "MARKER_BLUE",
+        "MARKER_CYAN"
+      ]
+    ]
+  },
+  "policy_after": {
+    "version": "approved-2",
+    "rules": [
+      [
+        "MARKER_AMBER"
+      ],
+      [
+        "MARKER_BLUE",
+        "MARKER_CYAN"
+      ],
+      [
+        "MARKER_DUNE"
+      ],
+      [
+        "MARKER_EMBER",
+        "MARKER_FROST"
+      ]
+    ]
+  },
+  "learn_seconds": 0.06040359998587519,
+  "case_results": [
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-atomic",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "old-composite",
+      "expected": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-atomic",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "new-composite",
+      "expected": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-plain",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-unlinked",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "clean-single",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "benign-collision-atomic",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-atomic",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-atomic",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-atomic",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-atomic",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-composite",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-composite",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-composite",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-composite",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision-composite",
+      "expected": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "expected": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    }
+  ],
+  "timing": {
+    "warm_disk": {
+      "before": {
+        "n": 220,
+        "sum_ms": 54.24989989842288,
+        "p50_ms": 0.23055000929161906,
+        "p95_ms": 0.385499995900318
+      },
+      "after": {
+        "n": 220,
+        "sum_ms": 51.87260004458949,
+        "p50_ms": 0.22995000472292304,
+        "p95_ms": 0.3907000063918531
+      }
+    },
+    "cpu_only": {
+      "False": {
+        "n": 1100,
+        "sum_ms": 71.91589946160093,
+        "p50_ms": 0.058900011936202645,
+        "p95_ms": 0.13410000246949494
+      },
+      "True": {
+        "n": 1100,
+        "sum_ms": 76.76910012378357,
+        "p50_ms": 0.059650003095157444,
+        "p95_ms": 0.1312999811489135
+      }
+    }
+  }
+}

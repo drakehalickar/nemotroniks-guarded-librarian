@@ -1,0 +1,95 @@
+{
+  "scope": "fresh isolated copy; synthetic fixtures only; no network; Windows/Python 3.12",
+  "tests": {
+    "librarian": {
+      "passed": 14,
+      "total": 14,
+      "seconds": 0.744
+    },
+    "knowledge_cycle": {
+      "passed": 15,
+      "total": 15,
+      "seconds": 3.65
+    },
+    "trust_guard": {
+      "passed": 15,
+      "total": 15,
+      "seconds": 0.133
+    },
+    "guarded_cycle": {
+      "passed": 15,
+      "total": 15,
+      "seconds": 3.627
+    },
+    "guard_learning": {
+      "passed": 10,
+      "total": 10,
+      "seconds": 0.406
+    }
+  },
+  "runners": {
+    "librarian": {
+      "tests": {
+        "seconds": 0.8245769999921322,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 1.154175400006352,
+        "success": true
+      }
+    },
+    "knowledge_cycle": {
+      "tests": {
+        "seconds": 3.7300754000025336,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 1.821520600002259,
+        "success": true
+      }
+    },
+    "trust_guard": {
+      "tests": {
+        "seconds": 0.20785209999303333,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 1.0609559000004083,
+        "success": true
+      },
+      "timing": {
+        "seconds": 0.36809430000721477,
+        "success": true
+      }
+    },
+    "guarded_cycle": {
+      "tests": {
+        "seconds": 3.7334604999923613,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 3.0035498999932315,
+        "success": true
+      },
+      "audit": {
+        "seconds": 0.07811770000262186,
+        "success": true
+      }
+    },
+    "guard_learning": {
+      "tests": {
+        "seconds": 0.48416780002298765,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 4.777207799983444,
+        "success": true
+      },
+      "timing": {
+        "seconds": 0.12369889998808503,
+        "success": true
+      }
+    }
+  },
+  "total_tests": 69
+}

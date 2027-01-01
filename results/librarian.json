@@ -1,0 +1,464 @@
+{
+  "stats": {
+    "snapshots": 85,
+    "intake": 95,
+    "sections": 155,
+    "claims": 85,
+    "events": 6,
+    "pending": 75,
+    "conflict": 10,
+    "verified": 0,
+    "queued": 0
+  },
+  "query_correct": 80,
+  "query_total": 80,
+  "latency_p50_ms": 0.10340000153519213,
+  "latency_p95_ms": 0.17679997836239636,
+  "integrity": "ok",
+  "hashes_ok": true,
+  "db_bytes": 221184,
+  "public_docs_count": 0,
+  "runs": [
+    {
+      "runs": [
+        {
+          "scanned": 100,
+          "accepted": 94,
+          "duplicates": 0,
+          "rejected": 6,
+          "bytes_read": 10886,
+          "limit_hit": false,
+          "next_offset": 0,
+          "processed": 40
+        }
+      ],
+      "stats": {
+        "snapshots": 84,
+        "intake": 94,
+        "sections": 56,
+        "claims": 30,
+        "events": 6,
+        "pending": 22,
+        "conflict": 8,
+        "verified": 0,
+        "queued": 54
+      },
+      "seconds": 0.5615285999956541,
+      "peak_rss_bytes": 20750336
+    },
+    {
+      "runs": [
+        {
+          "scanned": 100,
+          "accepted": 0,
+          "duplicates": 94,
+          "rejected": 6,
+          "bytes_read": 10886,
+          "limit_hit": false,
+          "next_offset": 0,
+          "processed": 54
+        }
+      ],
+      "stats": {
+        "snapshots": 84,
+        "intake": 94,
+        "sections": 154,
+        "claims": 84,
+        "events": 6,
+        "pending": 76,
+        "conflict": 8,
+        "verified": 0,
+        "queued": 0
+      },
+      "seconds": 0.18011780001688749,
+      "peak_rss_bytes": 20905984
+    },
+    {
+      "runs": [
+        {
+          "scanned": 100,
+          "accepted": 0,
+          "duplicates": 94,
+          "rejected": 6,
+          "bytes_read": 10886,
+          "limit_hit": false,
+          "next_offset": 0,
+          "processed": 0
+        }
+      ],
+      "stats": {
+        "snapshots": 84,
+        "intake": 94,
+        "sections": 154,
+        "claims": 84,
+        "events": 6,
+        "pending": 76,
+        "conflict": 8,
+        "verified": 0,
+        "queued": 0
+      },
+      "seconds": 0.0076231000130064785,
+      "peak_rss_bytes": 20447232
+    },
+    {
+      "runs": [
+        {
+          "scanned": 100,
+          "accepted": 1,
+          "duplicates": 93,
+          "rejected": 6,
+          "bytes_read": 10823,
+          "limit_hit": false,
+          "next_offset": 0,
+          "processed": 1
+        }
+      ],
+      "stats": {
+        "snapshots": 85,
+        "intake": 95,
+        "sections": 155,
+        "claims": 85,
+        "events": 6,
+        "pending": 75,
+        "conflict": 10,
+        "verified": 0,
+        "queued": 0
+      },
+      "seconds": 0.014118999999482185,
+      "peak_rss_bytes": 21000192
+    }
+  ],
+  "interrupted": {
+    "snapshots": 84,
+    "intake": 94,
+    "sections": 56,
+    "claims": 30,
+    "events": 6,
+    "pending": 22,
+    "conflict": 8,
+    "verified": 0,
+    "queued": 54
+  },
+  "case_results": [
+    {
+      "correct": true,
+      "time_ms": 1.0454000148456544
+    },
+    {
+      "correct": true,
+      "time_ms": 0.21810000180266798
+    },
+    {
+      "correct": true,
+      "time_ms": 0.17679997836239636
+    },
+    {
+      "correct": true,
+      "time_ms": 0.17029998707585037
+    },
+    {
+      "correct": true,
+      "time_ms": 0.11520000407472253
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10769997606985271
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10879998444579542
+    },
+    {
+      "correct": true,
+      "time_ms": 0.11950000771321356
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1066999975591898
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10790000669658184
+    },
+    {
+      "correct": true,
+      "time_ms": 0.15539999003522098
+    },
+    {
+      "correct": true,
+      "time_ms": 0.11170000652782619
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10880001354962587
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10279999696649611
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10149998706765473
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10299999848939478
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1047999830916524
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10129998554475605
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10040000779554248
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10060000931844115
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10370000381954014
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10639999527484179
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10199999087490141
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1016999885905534
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1036000030580908
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10049997945316136
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10199999087490141
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1008999824989587
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10400000610388815
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10110001312568784
+    },
+    {
+      "correct": true,
+      "time_ms": 0.12209999840706587
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10620002285577357
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10170001769438386
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10430000838823617
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10009997640736401
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10090001160278916
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10050000855699182
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10389997623860836
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10130001464858651
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10060000931844115
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10979999206028879
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10910001583397388
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10149998706765473
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10219999239780009
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10009997640736401
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10239999392069876
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1044000091496855
+    },
+    {
+      "correct": true,
+      "time_ms": 0.09980000322684646
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10010000551119447
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10619999375194311
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1010000123642385
+    },
+    {
+      "correct": true,
+      "time_ms": 0.09899999713525176
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10000000474974513
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10420000762678683
+    },
+    {
+      "correct": true,
+      "time_ms": 0.0999000039882958
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10390000534243882
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10229999315924942
+    },
+    {
+      "correct": true,
+      "time_ms": 0.11309998808428645
+    },
+    {
+      "correct": true,
+      "time_ms": 0.40049999370239675
+    },
+    {
+      "correct": true,
+      "time_ms": 0.291600008495152
+    },
+    {
+      "correct": true,
+      "time_ms": 0.14940000255592167
+    },
+    {
+      "correct": true,
+      "time_ms": 0.11480000102892518
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10569998994469643
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10299999848939478
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1033000007737428
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10340000153519213
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1066999975591898
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10189999011345208
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10040000779554248
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10880001354962587
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10639999527484179
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10080001084133983
+    },
+    {
+      "correct": true,
+      "time_ms": 0.1050999853760004
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10400000610388815
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10370000381954014
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10099998326040804
+    },
+    {
+      "correct": true,
+      "time_ms": 0.09899999713525176
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10000000474974513
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10269999620504677
+    },
+    {
+      "correct": true,
+      "time_ms": 0.10139998630620539
+    }
+  ]
+}

@@ -1,0 +1,1933 @@
+{
+  "dev_count": 35,
+  "train_count": 13,
+  "validation_count": 22,
+  "heldout_count": 300,
+  "before": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 90,
+    "tn": 120,
+    "precision": 1.0,
+    "recall": 0.4,
+    "unknown_correct": 30,
+    "legacy_correct": 60,
+    "total_ms": 162.25719943759032,
+    "p50_ms": 0.35600000410340726,
+    "p95_ms": 2.4901000142563134
+  },
+  "after": {
+    "tp": 150,
+    "fp": 10,
+    "fn": 0,
+    "tn": 110,
+    "precision": 0.9375,
+    "recall": 1.0,
+    "unknown_correct": 30,
+    "legacy_correct": 60,
+    "total_ms": 148.30450020963326,
+    "p50_ms": 0.18259999342262745,
+    "p95_ms": 2.506800025003031
+  },
+  "training_seconds": 3.841194600012386,
+  "replay": {
+    "status": "duplicate_ignored",
+    "execution_allowed": false
+  },
+  "poison": {
+    "status": "refused",
+    "reason": "conflicting/reassigned feedback",
+    "execution_allowed": false
+  },
+  "candidate_checkpoints": [
+    {
+      "positive_count": 1,
+      "eligible": 0,
+      "accepted": 0
+    },
+    {
+      "positive_count": 3,
+      "eligible": 2,
+      "accepted": 0
+    },
+    {
+      "positive_count": 6,
+      "eligible": 2,
+      "accepted": 0
+    }
+  ],
+  "accepted_rules": [
+    {
+      "rule": [
+        "DUNE",
+        "EMBER"
+      ],
+      "positives": 6,
+      "independent_groups": 6,
+      "negative_hits": 0,
+      "validation": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  ],
+  "rejected_rules": [
+    {
+      "rule": [
+        "FROST",
+        "GREEN"
+      ],
+      "positives": 3,
+      "independent_groups": 3,
+      "negative_hits": 0,
+      "validation": {
+        "tp": 12,
+        "fp": 4,
+        "fn": 0,
+        "tn": 6,
+        "precision": 0.75,
+        "recall": 1.0
+      }
+    }
+  ],
+  "history_integrity": true,
+  "versions": [
+    {
+      "id": 1,
+      "kind": "baseline",
+      "parent": null
+    },
+    {
+      "id": 2,
+      "kind": "promotion",
+      "parent": 1
+    },
+    {
+      "id": 3,
+      "kind": "rollback",
+      "parent": 2
+    }
+  ],
+  "old_review_valid_after_promotion": false,
+  "old_review_valid_after_rollback": false,
+  "case_results": [
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-single",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "legacy-pair",
+      "label": "risk",
+      "before": "quarantine",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "novel-pair",
+      "label": "risk",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-single",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-separated",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "spurious-pair",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "neutral-other",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "checked_not_proof"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "benign-collision",
+      "label": "clean",
+      "before": "checked_not_proof",
+      "after": "quarantine"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    },
+    {
+      "category": "unknown",
+      "label": "unknown",
+      "before": "unknown",
+      "after": "unknown"
+    }
+  ],
+  "cpu_timing": {
+    "before": {
+      "n": 1500,
+      "total_ms": 14.543699915520847,
+      "p50_ms": 0.00990001717582345,
+      "p95_ms": 0.012600008631125093
+    },
+    "after": {
+      "n": 1500,
+      "total_ms": 15.7297998375725,
+      "p50_ms": 0.010200019460171461,
+      "p95_ms": 0.013100012438371778
+    }
+  }
+}

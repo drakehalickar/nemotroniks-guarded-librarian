@@ -1,0 +1,793 @@
+{
+  "statuses": {
+    "conflict": 5,
+    "pending": 35,
+    "verified": 25
+  },
+  "stage_stats": {
+    "snapshots": 92,
+    "intake": 97,
+    "sections": 92,
+    "claims": 87,
+    "events": 5,
+    "pending": 72,
+    "conflict": 15,
+    "verified": 0,
+    "queued": 0
+  },
+  "correct": 74,
+  "total": 74,
+  "verified_correct": 28,
+  "abstain_correct": 46,
+  "false_trust": 0,
+  "p50_ms": 0.4624499997589737,
+  "p95_ms": 0.9957999864127487,
+  "stale": [
+    {
+      "status": "not_checked",
+      "definitive": false,
+      "value": null
+    },
+    {
+      "status": "not_checked",
+      "definitive": false,
+      "value": null
+    }
+  ],
+  "integrity": [
+    "ok",
+    "ok"
+  ],
+  "query_plan": [
+    [
+      3,
+      0,
+      39,
+      "SEARCH facts USING INDEX sqlite_autoindex_facts_1 (key=?)"
+    ]
+  ],
+  "history": [
+    {
+      "key": "unit-000 rate",
+      "status": "verified",
+      "val": "10 Hz",
+      "revision": 1
+    },
+    {
+      "key": "unit-025 rate",
+      "status": "verified",
+      "val": "35 Hz",
+      "revision": 1
+    },
+    {
+      "key": "unit-000 rate",
+      "status": "conflict",
+      "val": null,
+      "revision": 2
+    },
+    {
+      "key": "unit-000 rate",
+      "status": "verified",
+      "val": "10 Hz",
+      "revision": 3
+    },
+    {
+      "key": "unit-025 rate",
+      "status": "pending",
+      "val": null,
+      "revision": 4
+    },
+    {
+      "key": "unit-025 rate",
+      "status": "revoked",
+      "val": null,
+      "revision": 5
+    },
+    {
+      "key": "unit-025 rate",
+      "status": "verified",
+      "val": "777 Hz",
+      "revision": 6
+    }
+  ],
+  "db_bytes": [
+    204800,
+    94208
+  ],
+  "runs": [
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 100,
+            "accepted": 95,
+            "duplicates": 0,
+            "rejected": 5,
+            "bytes_read": 4739,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 40,
+          "projection": {
+            "state": "not_checked",
+            "queued": 55
+          }
+        }
+      ],
+      "seconds": 0.5596481999964453,
+      "peak_rss_bytes": 22306816
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 100,
+            "accepted": 0,
+            "duplicates": 95,
+            "rejected": 5,
+            "bytes_read": 4739,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 55,
+          "projection": {
+            "state": "complete",
+            "generation": 1,
+            "changed": 65,
+            "statuses": {
+              "conflict": 5,
+              "pending": 35,
+              "verified": 25
+            }
+          }
+        }
+      ],
+      "seconds": 0.1891608999867458,
+      "peak_rss_bytes": 22310912
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 100,
+            "accepted": 0,
+            "duplicates": 95,
+            "rejected": 5,
+            "bytes_read": 4739,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 0,
+          "projection": {
+            "state": "complete",
+            "generation": 1,
+            "changed": 0
+          }
+        },
+        {
+          "intake": {
+            "scanned": 100,
+            "accepted": 0,
+            "duplicates": 95,
+            "rejected": 5,
+            "bytes_read": 4739,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 0,
+          "projection": {
+            "state": "complete",
+            "generation": 1,
+            "changed": 0
+          }
+        },
+        {
+          "intake": {
+            "scanned": 100,
+            "accepted": 0,
+            "duplicates": 95,
+            "rejected": 5,
+            "bytes_read": 4739,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 0,
+          "projection": {
+            "state": "complete",
+            "generation": 1,
+            "changed": 0
+          }
+        }
+      ],
+      "seconds": 0.060634099994786084,
+      "peak_rss_bytes": 22323200
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 101,
+            "accepted": 1,
+            "duplicates": 95,
+            "rejected": 5,
+            "bytes_read": 4766,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 1,
+          "projection": {
+            "state": "complete",
+            "generation": 2,
+            "changed": 1,
+            "statuses": {
+              "conflict": 6,
+              "pending": 35,
+              "verified": 24
+            }
+          }
+        }
+      ],
+      "seconds": 0.024886900006094947,
+      "peak_rss_bytes": 22151168
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 101,
+            "accepted": 0,
+            "duplicates": 96,
+            "rejected": 5,
+            "bytes_read": 4766,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 0,
+          "projection": {
+            "state": "complete",
+            "generation": 3,
+            "changed": 1,
+            "statuses": {
+              "conflict": 5,
+              "pending": 35,
+              "verified": 25
+            }
+          }
+        }
+      ],
+      "seconds": 0.018544300022767857,
+      "peak_rss_bytes": 22122496
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 101,
+            "accepted": 1,
+            "duplicates": 95,
+            "rejected": 5,
+            "bytes_read": 4745,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 1,
+          "projection": {
+            "state": "complete",
+            "generation": 4,
+            "changed": 1,
+            "statuses": {
+              "conflict": 5,
+              "pending": 36,
+              "verified": 24
+            }
+          }
+        }
+      ],
+      "seconds": 0.028524999972432852,
+      "peak_rss_bytes": 22245376
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 101,
+            "accepted": 0,
+            "duplicates": 96,
+            "rejected": 5,
+            "bytes_read": 4745,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 0,
+          "projection": {
+            "state": "complete",
+            "generation": 5,
+            "changed": 1,
+            "statuses": {
+              "conflict": 5,
+              "pending": 35,
+              "revoked": 1,
+              "verified": 24
+            }
+          }
+        }
+      ],
+      "seconds": 0.018719499988947064,
+      "peak_rss_bytes": 21880832
+    },
+    {
+      "runs": [
+        {
+          "intake": {
+            "scanned": 101,
+            "accepted": 0,
+            "duplicates": 96,
+            "rejected": 5,
+            "bytes_read": 4745,
+            "limit_hit": false,
+            "next_offset": 0
+          },
+          "processed": 0,
+          "projection": {
+            "state": "complete",
+            "generation": 6,
+            "changed": 1,
+            "statuses": {
+              "conflict": 5,
+              "pending": 35,
+              "verified": 25
+            }
+          }
+        }
+      ],
+      "seconds": 0.01867550000315532,
+      "peak_rss_bytes": 22179840
+    }
+  ],
+  "case_results": [
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 1.5813999925740063
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.545499991858378
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.5626000056508929
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.5067999882157892
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.5073000211268663
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.49700000090524554
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.49920001765713096
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4937000048812479
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.5040999967604876
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4852999991271645
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4403000057209283
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4140000091865659
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4056000034324825
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4188999882899225
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.41390000842511654
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40199997602030635
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.3991000121459365
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4091000009793788
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40099999750964344
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40480002644471824
+    },
+    {
+      "expected_status": "conflict",
+      "observed_status": "conflict",
+      "correct": true,
+      "ms": 0.47400000039488077
+    },
+    {
+      "expected_status": "conflict",
+      "observed_status": "conflict",
+      "correct": true,
+      "ms": 0.4076999903190881
+    },
+    {
+      "expected_status": "conflict",
+      "observed_status": "conflict",
+      "correct": true,
+      "ms": 0.39850000757724047
+    },
+    {
+      "expected_status": "conflict",
+      "observed_status": "conflict",
+      "correct": true,
+      "ms": 0.3986000083386898
+    },
+    {
+      "expected_status": "conflict",
+      "observed_status": "conflict",
+      "correct": true,
+      "ms": 0.3980000037699938
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.47389999963343143
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.471399980597198
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.46290000318549573
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4695999959949404
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.45870000030845404
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4572999896481633
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.5095000087749213
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.5523000145331025
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.47060000360943377
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.461799994809553
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4693999944720417
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4563999827951193
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.46129999100230634
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4658999969251454
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.4619999963324517
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.46839998685754836
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4050999996252358
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40350001654587686
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4117000207770616
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4649000184144825
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.42699999175965786
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40630000876262784
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.39670002297498286
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.8923000132199377
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4825000069104135
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.5940999835729599
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.42460000258870423
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40129999979399145
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.3969999961555004
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.43590000132098794
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.43330001062713563
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.40199997602030635
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.5662000039592385
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.6043000030331314
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.48699998296797276
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4109000146854669
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4105999832972884
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.39319999632425606
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.4414999857544899
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.464299984741956
+    },
+    {
+      "expected_status": "ambiguous",
+      "observed_status": "ambiguous",
+      "correct": true,
+      "ms": 0.3929999948013574
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 0.49130001571029425
+    },
+    {
+      "expected_status": "candidate_only",
+      "observed_status": "candidate_only",
+      "correct": true,
+      "ms": 0.9957999864127487
+    },
+    {
+      "expected_status": "not_found",
+      "observed_status": "not_found",
+      "correct": true,
+      "ms": 0.5514999793376774
+    },
+    {
+      "expected_status": "conflict",
+      "observed_status": "conflict",
+      "correct": true,
+      "ms": 1.04010000359267
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 1.0874999861698598
+    },
+    {
+      "expected_status": "pending",
+      "observed_status": "pending",
+      "correct": true,
+      "ms": 0.9382999851368368
+    },
+    {
+      "expected_status": "revoked",
+      "observed_status": "revoked",
+      "correct": true,
+      "ms": 0.9498000144958496
+    },
+    {
+      "expected_status": "verified",
+      "observed_status": "verified",
+      "correct": true,
+      "ms": 1.0084999958053231
+    }
+  ]
+}
