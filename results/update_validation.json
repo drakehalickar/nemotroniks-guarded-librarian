@@ -1,0 +1,78 @@
+{
+  "tests": {
+    "librarian": 14,
+    "knowledge_cycle": 15,
+    "trust_guard": 15,
+    "guarded_cycle": 41,
+    "guard_learning": 10
+  },
+  "total_tests": 95,
+  "runners": {
+    "librarian": {
+      "tests": {
+        "seconds": 0.8538103000028059,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 1.1995521000062581,
+        "success": true
+      }
+    },
+    "knowledge_cycle": {
+      "tests": {
+        "seconds": 4.583020399993984,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 2.704303400008939,
+        "success": true
+      }
+    },
+    "trust_guard": {
+      "tests": {
+        "seconds": 0.2870557000278495,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 1.6003292999812402,
+        "success": true
+      },
+      "timing": {
+        "seconds": 0.43460889998823404,
+        "success": true
+      }
+    },
+    "guarded_cycle": {
+      "tests": {
+        "seconds": 26.27199720000499,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 2.971947400015779,
+        "success": true
+      },
+      "audit": {
+        "seconds": 0.10613550001289696,
+        "success": true
+      },
+      "authority": {
+        "seconds": 1.3355826999759302,
+        "success": true
+      }
+    },
+    "guard_learning": {
+      "tests": {
+        "seconds": 0.6106113000132609,
+        "success": true
+      },
+      "benchmark": {
+        "seconds": 6.3748029000125825,
+        "success": true
+      },
+      "timing": {
+        "seconds": 0.15101830000639893,
+        "success": true
+      }
+    }
+  }
+}

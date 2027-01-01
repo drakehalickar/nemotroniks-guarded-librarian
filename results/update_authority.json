@@ -1,0 +1,38 @@
+{
+  "r1": {
+    "status": "resolved",
+    "value": "10 Hz",
+    "reason": null,
+    "execution_allowed": false
+  },
+  "r2": {
+    "status": "resolved",
+    "value": "20 Hz",
+    "reason": null,
+    "execution_allowed": false
+  },
+  "old_policy_replay": {
+    "status": "not_checked",
+    "value": null,
+    "reason": "authority replay or rollback",
+    "execution_allowed": false
+  },
+  "old_policy_and_archive_rollback": {
+    "status": "not_checked",
+    "value": null,
+    "reason": "authority replay or rollback",
+    "execution_allowed": false
+  },
+  "old_policy_and_archive_refresh": {
+    "status": "not_checked",
+    "value": null,
+    "reason": "authority replay or rollback",
+    "execution_allowed": false
+  },
+  "current_policy_old_ledger": {
+    "status": "not_checked",
+    "value": null,
+    "reason": "ledger rollback or tamper",
+    "execution_allowed": false
+  }
+}

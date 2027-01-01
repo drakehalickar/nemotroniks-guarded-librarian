@@ -31,4 +31,12 @@ For manual CLI commands, see each component's README. All benchmark inputs are g
 - The learning lab simulates a separate reviewer using predetermined labels. It is not evidence of autonomous AI security learning. One incident cannot automatically promote a rule; development, validation, heldout data and version approval are separate.
 - No live system integration is included. Do not use this toolkit to approve execution or protect production systems.
 
-See REPORT.en.md / REPORT.ru.md and results/summary.json for scope, reproducibility and measured results. MIT license; all component code is original experimental Nemotroniks work. 
+See REPORT.en.md / REPORT.ru.md and results/summary.json for scope, reproducibility and measured results. MIT license; all component code is original experimental Nemotroniks work.
+
+## Guarded cycle resolution-authority prototype (update)
+The guarded_cycle example now supports a separate explicit conflict-resolution mode. Previously a conflict merely stayed conflict; there was no resolution replay API. A resolved outcome chooses an operator-authorized value while keeping dissent; it is not objective truth. The current exact evidence set and review scope/hash bind the head, and supersession ancestors must retain their evidence. The local HMAC-SHA256 layer authenticates a scope-policy envelope and each record with an authorized key, epoch, sequence, and context. A separate authenticated monotonic anchor, scope binding, and ledger reject stale/replayed decisions and archive-only rollback while the anchor remains intact.
+
+HMAC uses a shared secret, not Ed25519/public signatures. The trusted verifier can also sign; key compromise or coordinated rollback of archive + anchor + binding + trust root remains outside the guarantee. This applies only to explicitly enrolled scopes. Ordinary unsigned staging in never-enrolled scopes retains its earlier semantics. All output stays data-only: execution_allowed is never true. No Windows installation, production deployment, antivirus or security certification. Reproduce the ephemeral synthetic authority trace with run_all.py or:
+    cd guarded_cycle
+    python benchmark_authority.py --output authority-trace.json
+No keys are included; the benchmark creates temporary synthetic keys, never exports them. See REPORT.en.md and guarded_cycle/README.md.

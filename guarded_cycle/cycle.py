@@ -1,6 +1,7 @@
 import argparse, contextlib, hashlib, json, sqlite3, re, time, os, difflib
 from pathlib import Path
 import librarian as lib
+import resolution
 def readonly(path):
     c=sqlite3.connect(Path(path).resolve().as_uri()+'?mode=ro',uri=True);c.row_factory=sqlite3.Row;return c
 def policy_load(path,inbox=None):
@@ -87,7 +88,14 @@ def project(stage,index,policy):
             values={e['value'] for e in evidence}
             required=policy['requirements'].get(key,1)
             independent=independent_count(evidence,required)
+            head=policy.get('resolution_plan',{}).get('heads',{}).get(key)
             if not values:status='revoked';value=None
+            elif head:
+                selected=resolution.choose(policy,key,evidence,independent_count)
+                # An invalid explicit head cannot silently fall through to a
+                # normal answer just because one side was revoked.
+                status='resolved' if selected and len(values)>1 else 'not_checked'
+                value=selected['value'] if status=='resolved' else None
             elif len(values)>1:status='conflict';value=None
             elif independent>=required:status='verified';value=next(iter(values))
             else:status='pending';value=None
@@ -121,7 +129,7 @@ def answer(stage,index,policy,query,provisional=False):
     r=index.execute('SELECT * FROM facts WHERE key=?',(aliases[0],)).fetchone()
     if not r:return {'status':'not_found','definitive':False,'value':None}
     evidence=json.loads(r['evidence'])
-    if r['status']=='verified':
+    if r['status'] in ('verified','resolved'):
         # independently re-resolve exact span/hash in staging and policy before answering
         for e in evidence:
             blob=stage.execute('SELECT bytes FROM snapshots WHERE hash=?',(e['hash'],)).fetchone()
@@ -132,13 +140,20 @@ def answer(stage,index,policy,query,provisional=False):
             current=stage.execute("SELECT hash,state FROM intake WHERE name=? ORDER BY id DESC LIMIT 1",(e['name'],)).fetchone()
             rule=policy['rules'].get((e['name'],e['hash']))
             allowed=bool(rule and r['key'] in rule['keys'])
-            if not current or current['hash']!=e['hash'] or current['state']!='processed' or e['name'] in policy['revoked_names'] or e['hash'] in policy['revoked_hashes'] or e['allowed']!=allowed or e['source_group']!=(rule['group'] if allowed else None) or e['value']!=r['val']:
+            if not current or current['hash']!=e['hash'] or current['state']!='processed' or e['name'] in policy['revoked_names'] or e['hash'] in policy['revoked_hashes'] or e['allowed']!=allowed or e['source_group']!=(rule['group'] if allowed else None) or (r['status']=='verified' and e['value']!=r['val']):
                 return {'status':'not_checked','definitive':False,'value':None,'reason':'approval or active membership'}
         # Closure against all current active staging claims for this key.
         active=stage.execute("SELECT i.name,i.hash,c.line FROM claims c JOIN intake i ON c.hash=i.hash WHERE c.key=? AND i.state='processed' AND i.id=(SELECT max(j.id) FROM intake j WHERE j.name=i.name)",(r['key'],))
         actual={(x['name'],x['hash'],x['line']) for x in active if x['name'] not in policy['revoked_names'] and x['hash'] not in policy['revoked_hashes']}
-        if actual!={(e['name'],e['hash'],e['line']) for e in evidence} or independent_count(evidence,policy['requirements'].get(r['key'],1))<policy['requirements'].get(r['key'],1):
+        if actual!={(e['name'],e['hash'],e['line']) for e in evidence}:
             return {'status':'not_checked','definitive':False,'value':None,'reason':'evidence closure'}
+        if r['status']=='resolved':
+            selected=resolution.choose(policy,r['key'],evidence,independent_count)
+            if not selected or selected['value']!=r['val']:
+                return {'status':'not_checked','definitive':False,'value':None,'reason':'resolution closure'}
+            return {'status':'resolved','value':r['val'],'key':r['key'],'definitive':True,'evidence':[e for e in evidence if e['allowed'] and e['value']==r['val']],'conflicting_evidence':[e for e in evidence if e['value']!=r['val']],'resolution':selected,'generation':meta['generation'],'scope':'operator-selected conflict outcome; not objective truth'}
+        if policy.get('resolution_plan',{}).get('heads',{}).get(r['key']) or independent_count(evidence,policy['requirements'].get(r['key'],1))<policy['requirements'].get(r['key'],1):
+            return {'status':'not_checked','definitive':False,'value':None,'reason':'independent evidence'}
         return {'status':'verified','value':r['val'],'key':r['key'],'definitive':True,'evidence':[e for e in evidence if e['allowed']],'generation':meta['generation'],'scope':'operator-approved exact evidence, not objective truth'}
     return {'status':r['status'],'value':None,'key':r['key'],'definitive':False,'evidence':evidence if provisional else [],'generation':meta['generation']}
 def main():

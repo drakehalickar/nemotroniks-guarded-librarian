@@ -23,6 +23,8 @@ def main():
             d=out/lab
             s['benchmark']=run(lab,'benchmark',['benchmark.py','--run',str(d)])
             if lab in ('trust_guard','guard_learning'):s['timing']=run(lab,'timing',['timing.py','--run',str(d)])
-            if lab=='guarded_cycle':s['audit']=run(lab,'audit',['audit_run.py','--run',str(d)])
+            if lab=='guarded_cycle':
+                s['audit']=run(lab,'audit',['audit_run.py','--run',str(d)])
+                s['authority']=run(lab,'authority',['benchmark_authority.py','--output',str(d/'authority-trace.json')])
     (out/'summary.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
 if __name__=='__main__':main()
